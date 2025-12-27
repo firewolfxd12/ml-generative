@@ -1,0 +1,18 @@
+seed: 42
+device: auto
+
+data:
+  root: data/processed
+  batch_size: 64
+  num_workers: 2
+  image_size: 32
+
+training:
+  epochs: 20
+  lr: 0.0002
+  log_dir: runs
+  checkpoint_dir: artifacts
+
+model:
+  latent_dim: 128
+  base_channels: 32
